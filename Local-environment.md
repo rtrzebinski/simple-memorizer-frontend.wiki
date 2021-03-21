@@ -11,13 +11,13 @@ $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/
 - git
 
 ```
+$ brew install git
+```
+
+- node
+
+```
 $ brew install node
-```
-
-- npm
-
-```
-$ brew install npm
 ```
 
 ### Commands

@@ -1,28 +1,5 @@
-# macOS native
+Welcome to Simple Memorizer Frontend documentation
 
-### Requirements
+#### Table of contents
 
-- brew
-
-```
-$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-
-- git
-
-```
-$ brew install node
-```
-
-- npm
-
-```
-$ brew install npm
-```
-
-### Commands
-
-```
-$ make help
-$ make start
-```
+* [Local environment](https://github.com/rtrzebinski/simple-memorizer-frontend/wiki/Local-environment)

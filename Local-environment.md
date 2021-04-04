@@ -18,6 +18,7 @@ $ brew install git
 
 ```
 $ brew install node
+$ npm ci
 ```
 
 ### Commands
